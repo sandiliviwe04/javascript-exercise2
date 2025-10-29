@@ -1,0 +1,10 @@
+let number1 = 10;
+let number2 = 5;
+let stringNumber1 = number1.toString();
+let sum = number1 + number2;
+let product = number1 * number2;
+console.log("Number 1:", number1);
+console.log("Number 2:", number2);
+console.log("Number 1 as a string:", stringNumber1);
+console.log("Sum", sum);
+console.log("Product:", product);
